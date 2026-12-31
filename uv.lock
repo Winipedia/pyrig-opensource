@@ -1315,14 +1315,14 @@ wheels = [
 
 [[package]]
 name = "pyrig-codecov"
-version = "5.6.17"
+version = "5.6.19"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyrig" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4a/da/c06adc19b5f968ae54f9e484b493550f048e5f5d5e56ab83266f27cf062f/pyrig_codecov-5.6.17.tar.gz", hash = "sha256:4cfc5393cefec39c91f59d1854610ca648105c673d09aec0286ecfd74a15376e", size = 8253, upload-time = "2026-12-21T17:53:44.076Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6d/d3/a42cadf24fb8805eaa188c6e2ac9d5166e50129cdea1e3c8a8d5a703a639/pyrig_codecov-5.6.19.tar.gz", hash = "sha256:6ad4632cd1234595eec03b4acf2da773d978f660f1fbce75c8712e0c5e483ad5", size = 8254, upload-time = "2026-12-23T19:16:16.461Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5a/2a/353a204ad04214e4b4cb69dd08966635d025d0f81e4a67b531b031f5bd0d/pyrig_codecov-5.6.17-py3-none-any.whl", hash = "sha256:5d339f9faa5276a293011397cdf4b5921fb9c07df724f4e22a64332283a45298", size = 11424, upload-time = "2026-12-21T17:53:43.089Z" },
+    { url = "https://files.pythonhosted.org/packages/c9/cc/514d0efc194bee8879d8498b442fc037873cf46df158e880f6a9d0595eb5/pyrig_codecov-5.6.19-py3-none-any.whl", hash = "sha256:026a62e885d20bb0262e5f6395013773dc259979a90a836bfa8b2a0161801da1", size = 11422, upload-time = "2026-12-23T19:16:15.394Z" },
 ]
 
 [[package]]
